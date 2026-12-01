@@ -1,36 +1,36 @@
 ## S1S1S1
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|SIVR-520|[憧れのIcupグラドルが僕専用の性処理メイドになっておち○ぽのお世話をしてくれる世界](https://moive.pp.ua/index.php/archives/87409/)|![image](https://cdn.up-timely.com/image/2/content/87291/XJJXe0ZS8JPLve3cm9sh9RsIAYmQPMM4dzWEt55H.jpg)|2026-10-30
-2|SNOS-430|[素人感謝祭！木村愛心ガチファン10名とおっぱい祭り【パイズリゲーム！乱交パーティー！お宅デリバリーSEX！】モリモリ贅沢2DAYS](https://moive.pp.ua/index.php/archives/87357/)|![image](https://cdn.up-timely.com/image/2/content/87791/Dd1SHaKNW77BtzzjWocVEdYCGPEh2bHQktaqir5Z.jpg)|2026-10-27
-3|SNOS-420|[彼氏にスク水通学を命じられ… 痴漢され、好きぴに見られ、感じちゃう… お下品少女](https://moive.pp.ua/index.php/archives/87338/)|![image](https://cdn.up-timely.com/image/2/content/87796/gMxidfm0K4aVcA4yVKgksd4OEC5C65xsylpLJazG.jpg)|2026-10-27
-4|SNOS-415|[酔うと100%記憶失くす職場の後輩を毎日飲みに誘い、オナホ扱いブチ込み放題！でも翌日はケロッと平気な可愛い女ww](https://moive.pp.ua/index.php/archives/87333/)|![image](https://cdn.up-timely.com/image/2/content/87790/OWumFJJoSiiqr4TqtjhnnxaRfgL0qsyzfhUuIAIy.jpg)|2026-10-27
-5|SNOS-439|[「一発ヤラせてよ！」アラサー女の教師さん、ムラムラし過ぎて教え子ち●ぽに手を出す。](https://moive.pp.ua/index.php/archives/87325/)|![image](https://cdn.up-timely.com/image/2/content/87786/dr58yZcioSCuzJCd29F09FupglyyWd1TdcsSthkp.jpg)|2026-10-27
-6|SNOS-416|[大人っぽくて可愛い3つ上の家庭教師お姉さんと、親不在の家でずっと、死ぬほど、ヤリまくった。](https://moive.pp.ua/index.php/archives/87308/)|![image](https://cdn.up-timely.com/image/2/content/87799/X4Rdo663E7BBsxF228aAYexMApWIsduOWPanuNh4.jpg)|2026-10-27
-7|SNOS-410|[「やめて」が言えない気弱な姪っ子に欲情し こっそりハメ続けたら…まさかのオジチ●ポの虜。](https://moive.pp.ua/index.php/archives/87302/)|![image](https://cdn.up-timely.com/image/2/content/87785/yfBEQHojtxPfuJbvxqH12t24y3Kcy3zcrs0YkhgN.jpg)|2026-10-27
-8|SNOS-451|[パパ活で起きた奇跡！女学生マ●コと中年チ●ポがシンデレラフィット！キモチよすぎて、年の差ガチ恋むさぼり合い！](https://moive.pp.ua/index.php/archives/87298/)|![image](https://cdn.up-timely.com/image/2/content/87783/IGEPZSdsuX8TvHJxjI4u8z1CB0aTHQ2os75jJDfa.jpg)|2026-10-27
-9|SNOS-390|[ハタチ迎えた姪っ子が初飲酒でチュパチュパチューチュー【ベロチュウ・全身リップ・バキュームフェラ】体中キスマークだらけにしちゃうエロ吸い超キス魔に覚醒した夜](https://moive.pp.ua/index.php/archives/87292/)|![image](https://cdn.up-timely.com/image/2/content/87787/dW0nV6hzjjGifkvsTSSEE50cqdfcsbUQeMEPB4gB.jpg)|2026-10-27
-10|SNOS-438|[夢乃あいかがレクチャーしながら死ぬほどイッちゃう！観れば絶対ピストン上手くなる実戦How to 中イキSEX](https://moive.pp.ua/index.php/archives/87272/)|![image](https://cdn.up-timely.com/image/2/content/87801/bwUZvjQaXOX03WvolPUM5Lajs5GHQatzx9QmIb7j.jpg)|2026-10-27
+1|SIVR-556|[S1専属マブダチ3人お泊り女子会に電撃参戦！？Vlog撮影のアシスタントとして召喚…終始ふざけて戯れてエロがってくる最高に楽しくてシコい小悪魔ハーレム体験](https://moive.pp.ua/index.php/archives/88765/)|![image](https://cdn.up-timely.com/image/2/content/88398/LwhNUUEOqYPBWktbCCUGFWYkjaqOhQd3MmlnexAf.jpg)|2026-11-29
+2|SNOS-442|[大人びたサークル先輩の着替えを覗いたら…このスリム巨乳ボディ！本気でお願いしたら何度もヤラせてもらえた。](https://moive.pp.ua/index.php/archives/88748/)|![image](https://cdn.up-timely.com/image/2/content/88286/1Mh73ijoCeFAHaDvkdcuLsRLZs19VdSo15jdxiyI.jpg)|2026-11-24
+3|SNOS-518|[上司の俺をダメにするドエロ新卒愛人 妻よりも最高に気持ちいい170cm長身Gカップ部下と毎週ハメ狂いするセフレ不倫。](https://moive.pp.ua/index.php/archives/88747/)|![image](https://cdn.up-timely.com/image/2/content/88298/9Vnw6H3c509tNDwbG7J3TQ5jiSEudjLuSqKDzvOZ.jpg)|2026-11-24
+4|SNOS-470|[何度でも連イキできる異常敏感ゾーン突入！たっぷり８時間かけた徹底スロー愛撫から始まる、とことん焦らす！トロける！潮吹く！深くイク！【性感爆発】トランスFUCK](https://moive.pp.ua/index.php/archives/88740/)|![image](https://cdn.up-timely.com/image/2/content/88540/9HhWG9F28xPVQuENzpym79Xrdy2uKKuLNqrtkbhC.jpg)|2026-11-24
+5|SNOS-455|[「いっぱいイジメてください…」勤勉生徒の裏顔はおじさん好き好きいいなりマゾ](https://moive.pp.ua/index.php/archives/88739/)|![image](https://cdn.up-timely.com/image/2/content/88290/gDhejS8JUcNslL1DQStqH54mLEKXB58XbJWzVlhf.jpg)|2026-11-24
+6|SNOS-469|[朝、何食わぬ顔で旦那を見送ったあと、ご近所愛人宅でマゾ調教される平日の昼下がり](https://moive.pp.ua/index.php/archives/88730/)|![image](https://cdn.up-timely.com/image/2/content/88277/EESSoHzy7QDncQpt9LFM060Uz4ntTcFcuSFzrOI3.jpg)|2026-11-24
+7|SNOS-422|[完全主観であなたを好きすぎる河北彩花がドキドキの告白！ 世界で一番アツい逆NTR体験しませんか？](https://moive.pp.ua/index.php/archives/88717/)|![image](https://cdn.up-timely.com/image/2/content/88287/8SuTWbY5nPMnL5OUwuXFXSTrxcKtIqFDcSgeMaPe.jpg)|2026-11-24
+8|SNOS-471|[仕事バリバリかと思ったら案外誰とでもヤるガバガバちゃん。 一生懸命で頑張り屋 大都心で必死に働く新卒2年目若手OLさん（24）ON／OFF密着ドキュメント](https://moive.pp.ua/index.php/archives/88700/)|![image](https://cdn.up-timely.com/image/2/content/88284/hy3KpXbDWUJoVGEWuSn0bfx5fMR5nLVs1cv8EVfK.jpg)|2026-11-24
+9|SNOS-429|[ぶっちぎりに可愛い一軍リーダー格女子の万引き現場を押さえた担任教師。「縛って脱がしてめちゃくちゃシテやるぅ～」](https://moive.pp.ua/index.php/archives/88689/)|![image](https://cdn.up-timely.com/image/2/content/88296/qzBSpGwCTAR6t2Bk94Ml6iyanIXA0bE0JxhSvum9.jpg)|2026-11-24
+10|SNOS-474|[夫に構ってもらえない子持ち妻がバイト先の10個下DTくんチ●ポに出産以来の膣キュンキュン](https://moive.pp.ua/index.php/archives/88671/)|![image](https://cdn.up-timely.com/image/2/content/88293/HAAg2BX9qxA3RK6dXwhtWiQ7hBTTHIAyOMK6BQ7h.jpg)|2026-11-24
 
 
-[MORE](/S1S1S1/2026-10.md)
+[MORE](/S1S1S1/2026-11.md)
 
 ## Madonna
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|JUR-846|[「義母さん、子供が欲しいんでしょ？」 淡白な夫の単身赴任中、私は性欲旺盛な連れ子の雄一君に種付け中出しされ続けました…。](https://moive.pp.ua/index.php/archives/87342/)|![image](https://cdn.up-timely.com/image/10/content/87835/NbYjkoyxSRLIUl3qW74BN4inLRXusm6Zjr5AxLku.jpg)|2026-10-27
-2|JUR-386|[緊・急・帰・国 世界を震撼させたサックス奏者の人妻 松嶌旬香 30歳 AVデビュー!!](https://moive.pp.ua/index.php/archives/87341/)|![image](https://cdn.up-timely.com/image/10/content/87829/HqdtqxiWin7wdSjEOdy9WkpbmVYhBXEB0hFtLDlA.jpg)|2026-10-27
-3|JUR-889|[息子の友人ともう5年間、セフレ関係を続けていますー。 年下の子と不埒な火遊び…中出し情事に溺れる私。](https://moive.pp.ua/index.php/archives/87340/)|![image](https://cdn.up-timely.com/image/10/content/87831/u9rN7Xj474IxVeYOyrkFU3QYPzgyrc8fffVUawGe.jpg)|2026-10-27
-4|JUR-858|[掃除中の無防備尻を即ズボされてまさかのケツ穴剥き出しでイキ狂い、何度も何度も生ハメＳＥＸに溺れた美しすぎる人妻デカ尻家政婦。](https://moive.pp.ua/index.php/archives/87339/)|![image](https://cdn.up-timely.com/image/10/content/87824/UI3qKLiztWbk3u21RaziohIikOxaByngTrt8NEFx.jpg)|2026-10-27
-5|JUR-279|[大型専属 宝生みさと Madonna 正式 DEBUT 滴る汗、溢れる愛、奪い合う唇、濃密すぎる接吻と情熱SEX。](https://moive.pp.ua/index.php/archives/87331/)|![image](https://cdn.up-timely.com/image/10/content/87819/8QA0Z0WSAkGf1BRWSpzaQr6xYbMfu4nlj7v5GvLS.jpg)|2026-10-27
-6|JUR-108|[会社の地味な人妻経理を ≪濃厚マゾ潮≫吹き散らかす、俺専用の愛人に仕立て上げた―。](https://moive.pp.ua/index.php/archives/87329/)|![image](https://cdn.up-timely.com/image/10/content/87814/EbLgIzKjD8zpZhdK0V9CJ4BVtFgpkx81b63jybEy.jpg)|2026-10-27
-7|JUR-883|[汗ほとばしる人妻の圧倒的な腰振りで、僕は一度も腰を動かさずに中出ししてしまった。](https://moive.pp.ua/index.php/archives/87324/)|![image](https://cdn.up-timely.com/image/10/content/87837/WTCcxX9xOW7dNj1Z1cFlwBLBtwEZFMtSt8pLmv3F.jpg)|2026-10-27
-8|JUR-896|[麗しきランジェリー、唾液と精液で汚れた酬いの人妻保険外交員](https://moive.pp.ua/index.php/archives/87295/)|![image](https://cdn.up-timely.com/image/10/content/87826/yPnZ8XP65kGBfQcYTmhjBWNrcMJcIpqbjWOwP2WA.jpg)|2026-10-27
-9|JUR-874|[吹き出る汗、吹き飛ぶ理性―。 宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫ＳＥＸ。](https://moive.pp.ua/index.php/archives/87294/)|![image](https://cdn.up-timely.com/image/10/content/87822/OPZc1hWMuZa5aU5XeB4EGcrfNmdH9bTmqIY7628g.jpg)|2026-10-27
-10|ROEB-021|[オトコを揺さぶる自然体エロス　吉永塔子　MONROE 2nd BEST 8時間16本番](https://moive.pp.ua/index.php/archives/87287/)|![image](https://cdn.up-timely.com/image/10/content/87834/63ARJnE3gE5Kbvpt5FwMsqtnLFTOLHNhc8qxb4D3.jpg)|2026-10-27
+1|JUVR-322|[超高画質８K 「私、あなたのせいでもっと敏感になっちゃった…」 産後、感度が上がった部長の嫁・菜々美さんと不倫関係の僕は 月に1度、部長が地方出張の度に種付け中出しを続けています。](https://moive.pp.ua/index.php/archives/88804/)|![image](https://cdn.up-timely.com/image/10/content/87602/U5EYW9tVfdsVw5t8RiFX0nDfLZ1beovchaizQNmj.jpg)|2026-11-27
+2|JUR-907|[妻には口が裂けても言えません、義母さんを孕ませてしまったなんて…。 -1泊2日の温泉旅行で、我を忘れて中出ししまくった僕。-](https://moive.pp.ua/index.php/archives/88749/)|![image](https://cdn.up-timely.com/image/10/content/88337/AWby7xEBdMsaZFmQI8J2Mh1nx8LYIT12MxW4fVtG.jpg)|2026-11-24
+3|ACHJ-098|[母性と柔パイで男家族を献身的に躾ける  世話焼き乳母](https://moive.pp.ua/index.php/archives/88727/)|![image](https://cdn.up-timely.com/image/10/content/88316/Kq0L5Xb7OR8O8hmjqWnIrjAvO8gUYV76WGCcvjQ1.jpg)|2026-11-24
+4|JUR-893|[「義母さんが、オトナの接吻を教えてあげる…。」 初心な夫の連れ子の唇と童貞を奪う艶美な義母](https://moive.pp.ua/index.php/archives/88719/)|![image](https://cdn.up-timely.com/image/10/content/88320/VAgC3bps90vpHfDjsOsowIBdG30wqlrQJgpSiFmj.jpg)|2026-11-24
+5|JUR-894|[学級委員の僕だけが知る生徒指導・かな先生の裏の顔。放課後、学校イチ生真面目な女教師と校内露出に明け暮れていますー。](https://moive.pp.ua/index.php/archives/88712/)|![image](https://cdn.up-timely.com/image/10/content/88323/GzIqvW3wVtNRLLI8nIUlwjcr2dAzfhXnCoXn449Q.jpg)|2026-11-24
+6|JUR-906|[吹き出る汗、吹き飛ぶ理性―。 宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫ＳＥＸ。](https://moive.pp.ua/index.php/archives/88705/)|![image](https://cdn.up-timely.com/image/10/content/88324/wWrIsr0VyBKh9PvaWY4pnwwJimdkLk7cXuYotl8D.jpg)|2026-11-24
+7|JUR-924|[息子の友人ともう5年間、セフレ関係を続けていますー。 年下の子と不埒な火遊び…中出し情事に溺れる私。](https://moive.pp.ua/index.php/archives/88698/)|![image](https://cdn.up-timely.com/image/10/content/88325/4FLJdcugL37TpUNIZ4W1iJey4E9H7PztzB0aLHNs.jpg)|2026-11-24
+8|URE-143|[原作：うぶお屋 気が強くて雑魚ま●こな妻は誰かのおさがり　実写版 気丈な人妻を連続イカセ調教!! ドMな本性を晒し夫を嫉妬に狂わせる寝取られウェディング交尾!!](https://moive.pp.ua/index.php/archives/88696/)|![image](https://cdn.up-timely.com/image/10/content/88330/IrZIwcK4ivBvbzeQ5HZWWn1FweXo5maDXomMWSAw.jpg)|2026-11-24
+9|JUR-873|[昔私の事が好きだった粗チンの幼馴染が、性欲旺盛な巨チン男に進化していたので、何度も生ハメＳＥＸに溺れてしまった…。](https://moive.pp.ua/index.php/archives/88693/)|![image](https://cdn.up-timely.com/image/10/content/88319/Xeyzu4bkDKxHYt0H1pVru6hb2gOMbevkvZJVUbfP.jpg)|2026-11-24
+10|JUR-908|[掃除中の無防備尻を即ズボされてまさかのケツ穴剥き出しでイキ狂い、何度も何度も生ハメＳＥＸに溺れた美しすぎる人妻デカ尻家政婦。](https://moive.pp.ua/index.php/archives/88684/)|![image](https://cdn.up-timely.com/image/10/content/88314/bfvu2n380rkMPsoL1sEK8OQk5f0bfU2rTmeS2YVD.jpg)|2026-11-24
 
 
-[MORE](/Madonna/2026-10.md)
+[MORE](/Madonna/2026-11.md)
 
 ## Heyzo
 |NO.|品番|Title|Cover|Release|
@@ -52,156 +52,159 @@
 ## 1Pondo
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|102926_001|[汗と愛液と唾液でビチョ濡れ](https://moive.pp.ua/index.php/archives/87366/)|![image](https://www.1pondo.tv/assets/sample/102926_001/str.jpg)|2026-10-29
-2|102726_001|[余裕で三連発できちゃう極上の女優 南条いちか](https://moive.pp.ua/index.php/archives/87172/)|![image](https://www.1pondo.tv/assets/sample/102726_001/str.jpg)|2026-10-27
-3|102426_001|[巨乳プリ尻ナースの神対応](https://moive.pp.ua/index.php/archives/87052/)|![image](https://www.1pondo.tv/assets/sample/102426_001/str.jpg)|2026-10-24
-4|102226_001|[まんチラの誘惑 ~尻チラにビンビン！~](https://moive.pp.ua/index.php/archives/86946/)|![image](https://www.1pondo.tv/assets/sample/102226_001/str.jpg)|2026-10-22
-5|101726_001|[夫婦交換 ~たまには親友の穴も竿もいいじゃあない！~](https://moive.pp.ua/index.php/archives/86863/)|![image](https://www.1pondo.tv/assets/sample/101726_001/str.jpg)|2026-10-17
-6|101526_001|[高級ソープへようこそ 田中華恋](https://moive.pp.ua/index.php/archives/86813/)|![image](https://www.1pondo.tv/assets/sample/101526_001/str.jpg)|2026-10-15
-7|101226_001|[ときめき ~ 生ハメ中出し発情デート ~](https://moive.pp.ua/index.php/archives/86634/)|![image](https://www.1pondo.tv/assets/sample/101226_001/str.jpg)|2026-10-12
-8|101026_001|[完全主観！ヤリマン乱交パーティー](https://moive.pp.ua/index.php/archives/86504/)|![image](https://www.1pondo.tv/assets/sample/101026_001/str.jpg)|2026-10-10
-9|100826_001|[プロフェショナルSEXY女優の流儀 櫻木梨乃](https://moive.pp.ua/index.php/archives/86512/)|![image](https://www.1pondo.tv/assets/sample/100826_001/str.jpg)|2026-10-08
-10|100626_001|[高級ソープへようこそ 朝比奈菜々子 美咲マヤ](https://moive.pp.ua/index.php/archives/86347/)|![image](https://www.1pondo.tv/assets/sample/100626_001/str.jpg)|2026-10-06
+1|112826_001|[脱ぎたてパンティの匂いに誘われて ~我慢汁が止まらない！~](https://moive.pp.ua/index.php/archives/88755/)|![image](https://www.1pondo.tv/assets/sample/112826_001/str.jpg)|2026-11-28
+2|112626_001|[騎乗位タイムトライアル！ 綾野はるか](https://moive.pp.ua/index.php/archives/88753/)|![image](https://www.1pondo.tv/assets/sample/112626_001/str.jpg)|2026-11-26
+3|112326_001|[高級ソープへようこそ 坂谷しほ](https://moive.pp.ua/index.php/archives/88542/)|![image](https://www.1pondo.tv/assets/sample/112326_001/str.jpg)|2026-11-23
+4|112226_001|[隣の美人妻を土下座！怒涛の垂直式イラマチオ性交](https://moive.pp.ua/index.php/archives/88540/)|![image](https://www.1pondo.tv/assets/sample/112226_001/str.jpg)|2026-11-22
+5|112126_001|[ようこそ、私のヤリ部屋へ！情熱の赤いランジェリー~](https://moive.pp.ua/index.php/archives/88411/)|![image](https://www.1pondo.tv/assets/sample/112126_001/str.jpg)|2026-11-21
+6|111926_001|[金髪の裸エプロン](https://moive.pp.ua/index.php/archives/88403/)|![image](https://www.1pondo.tv/assets/sample/111926_001/str.jpg)|2026-11-19
+7|111726_001|[働きウーマン ~陰キャOLはアイドル級の美女だった~](https://moive.pp.ua/index.php/archives/88196/)|![image](https://www.1pondo.tv/assets/sample/111726_001/str.jpg)|2026-11-17
+8|111426_001|[恋愛トラブルメーカー野郎とチョメチョメ！](https://moive.pp.ua/index.php/archives/88187/)|![image](https://www.1pondo.tv/assets/sample/111426_001/str.jpg)|2026-11-14
+9|111226_001|[騎乗位タイムトライアル！ 田中莉乃](https://moive.pp.ua/index.php/archives/87940/)|![image](https://www.1pondo.tv/assets/sample/111226_001/str.jpg)|2026-11-12
+10|111026_001|[騎乗位タイムトライアル！ 白咲雪乃](https://moive.pp.ua/index.php/archives/87939/)|![image](https://www.1pondo.tv/assets/sample/111026_001/str.jpg)|2026-11-10
 
 
-[MORE](/1Pondo/2026-10.md)
+[MORE](/1Pondo/2026-11.md)
 
 ## Moodyz
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|MDVR-447|[風呂を借りに来た美乳JDの無防備すぎる濡れ乳&髪がエロすぎて…我慢できすにビッショリ濃厚SEXしまくった。](https://moive.pp.ua/index.php/archives/87381/)|![image](https://cdn.up-timely.com/image/30/content/87393/TUuf8QqR1SFyDLproXfnoEsowlebgWXu1Y5HAe5l.jpg)|2026-10-28
-2|MDVR-448|[最強ガチ親友“ぞのぶき”コンビのVlog撮影に同行したら…飲んで、はしゃいで、歌って、エロがって自由奔放 Happy Foxy Days！](https://moive.pp.ua/index.php/archives/87234/)|![image](https://cdn.up-timely.com/image/30/content/87493/UDoX2qp64lRiSRTv9C4J2hLKqWKA6gHFsWBQ78Xy.jpg)|2026-10-26
-3|MDVR-450|[後輩OL・八木奈々とまさかの相部屋に！男を狂わせる涎だらだら濃密ベロキス密着でカノジョがいることを忘れ一晩中精子を搾られ続けた。](https://moive.pp.ua/index.php/archives/86997/)|![image](https://cdn.up-timely.com/image/30/content/87279/ZuR8r36MeF3HYCx0nO162MOYdKH314cKRdLYqGLd.jpg)|2026-10-22
-4|MIDA-826|[息子が大好きな保育園のひなの先生と妻子が実家に帰省中にデート密会をして 週末ホテルでめちゃくちゃヤリまくった 甘やかし不倫お泊りセックス](https://moive.pp.ua/index.php/archives/87043/)|![image](https://cdn.up-timely.com/image/30/content/87772/EYGiY3H6sgJkkx0UmYfV8OlHlda8TTyL9JbNpcTj.jpg)|2026-10-20
-5|MIDA-818|[MOODYZ電撃移籍×解禁 102cmJカップ生まれて初めての中出し性交](https://moive.pp.ua/index.php/archives/87042/)|![image](https://cdn.up-timely.com/image/30/content/87758/P6K6kxpoQxZqUs3VuGhSKzmD0ewvWu7qSXyG5zcD.jpg)|2026-10-20
-6|MNGS-080|[妻と喧嘩して家出して地元に帰宅したら、小悪魔元カノとまさかの再会。死ぬほど愛されキスされ痴女られて、、、ベロキス中出し不倫に溺れた温泉旅](https://moive.pp.ua/index.php/archives/87041/)|![image](https://cdn.up-timely.com/image/30/content/87760/k3NmIZzA6hTpYrOBx3lg9LAqImc5ylZN9eOULDxG.jpg)|2026-10-20
-7|MIDA-827|[抜き禁止のセクキャバで口元隠れ美女がこっそりシャブって挟んでハメさせてくれる魅惑のフェべチオパイズリ](https://moive.pp.ua/index.php/archives/87026/)|![image](https://cdn.up-timely.com/image/30/content/87768/P9TcH4wfqniBTdSm2JP8Vi347LBL7UigQzbVozeP.jpg)|2026-10-20
-8|MIDA-821|[七沢みあの身体で最もエッチな大きめコリコリ乳首を5日間かけて弱点化するポリネシアン乳首開発性交](https://moive.pp.ua/index.php/archives/87024/)|![image](https://cdn.up-timely.com/image/30/content/87759/DBjVzEZLipwl4O6UzGSDIpXCt86VSqisMkmgwrCi.jpg)|2026-10-20
-9|MIAB-679|[都合のイイ肉オナホ後輩　ムラついた時は精飲＆首絞め中出しでイカせ放題な俺専用マ〇コ。](https://moive.pp.ua/index.php/archives/87019/)|![image](https://cdn.up-timely.com/image/30/content/87762/jDzW9etNGO0TJE8fymgC6dnwLbCUM5fz7dtjIUyf.jpg)|2026-10-20
-10|MIDA-825|[ラブホに連れ込みおじチ●ポいじめ♪小悪魔ロ●痴女っ娘のぷにぷにＷ生尻サンドイッチ「二人でぎゅうぎゅうに挟んで搾り取ってあげるね♪」](https://moive.pp.ua/index.php/archives/87016/)|![image](https://cdn.up-timely.com/image/30/content/87763/2bqdtfQXjAGN8Phf3GVR8NhTty6CDousBjpg2ojs.jpg)|2026-10-20
+1|MDVR-453|[爆乳イジリ特化！見上げ乳アングル超充実。SEXの練習のためにボクに乳を吸わせたがるＪカップ幼馴染と中出しでハメまくった。](https://moive.pp.ua/index.php/archives/88577/)|![image](https://cdn.up-timely.com/image/30/content/87637/eZmJTHlXdu2x3mnfuPrveNBkLW0xRwouHE0G24Pc.jpg)|2026-11-24
+2|MDVR-468|[尊すぎる最強幼ビジュ平野楓 VR解禁　笑顔が似合う僕らの妹は、ドMかもしれない。](https://moive.pp.ua/index.php/archives/88618/)|![image](https://cdn.up-timely.com/image/30/content/88376/YvabWaUV9Mo7RGZ6GyTJYWzcZ8c9jIlrA9F4Jyrz.jpg)|2026-11-23
+3|MIZD-566|[NextStage. 七沢みあ720min8周年BEST](https://moive.pp.ua/index.php/archives/88397/)|![image](https://cdn.up-timely.com/image/30/content/88258/8LfE6YFYJCija52YYKQVhPjr1zsZ5qMBEDhY2yli.jpg)|2026-11-17
+4|MIDA-860|[「ウチのスケベ肛門ペロペロさせたるで！」アナル舐めさせデカ尻ビッ痴M性感 ケツ穴くぱぁ淫乱コスで顔騎プレス！ヒクヒク見せつけ超ワイルドヒップ杭打ち中出しFUCKヘブン](https://moive.pp.ua/index.php/archives/88391/)|![image](https://cdn.up-timely.com/image/30/content/88244/C50v9elQGiclCEqpC3PfB1yPRQyJWjRftlJPFR14.jpg)|2026-11-17
+5|MNGS-087|[キンタマ空っぽになるまで何発でも連射させまくってくれる！デカパイご奉仕中出し放題オナニーサポート](https://moive.pp.ua/index.php/archives/88367/)|![image](https://cdn.up-timely.com/image/30/content/88246/LCJItmHdr9sz1AJzW3NBJd9sHWjdz9eo58Mr9SpN.jpg)|2026-11-17
+6|MIDA-857|[甘えていいですか？ね？先輩 初めて付き合った華奢で小柄な彼女に ず～っと上目遣いで求愛ＳＥＸで 何発も射精させてくる 痴女っこ甘サド後輩彼女](https://moive.pp.ua/index.php/archives/88362/)|![image](https://cdn.up-timely.com/image/30/content/88264/tpMnXqiG5uRh5SNLExuA5Xq8ko4ZIP6ego7YkG10.jpg)|2026-11-17
+7|MIKR-134|[綺麗なお姉さんに見つめられながら、チ〇ポバカになるまで甘く優しく抜いてくれる甘サドメンズエステ](https://moive.pp.ua/index.php/archives/88361/)|![image](https://cdn.up-timely.com/image/30/content/88240/GO1FX07xYiUFwNcroqCCTBrbUDOgx4NGABnVGWFZ.jpg)|2026-11-17
+8|MNGS-088|[持ち物検査で「吸うやつ」が見つかって…生意気ギャル生徒と陰キャ教師が立場逆転！毎日ガクブル放課後おもらし中出し指導されてマジ最悪だよぉ～！](https://moive.pp.ua/index.php/archives/88348/)|![image](https://cdn.up-timely.com/image/30/content/88248/o0Zmqr3QdVH81nCSQ3EGkEylqRlsRHU1KebSDnpj.jpg)|2026-11-17
+9|MIDA-856|[汁増し増しヌルテカ卑猥Hカップで超パイズリ密着！ウブな顔して絶対連射させてくれるおっぱい超ご奉仕ソープランド](https://moive.pp.ua/index.php/archives/88344/)|![image](https://cdn.up-timely.com/image/30/content/88263/BiRRZaXOVqGi6s9kfftyV5TMlMPk6JKiISZZoIPD.jpg)|2026-11-17
+10|MIDA-866|[エビ反りギュイン！絶頂687回痙攣8167回イキ潮5926cc絶頂Special 禁欲アクメオーガズム 1カ月焦らされ24時間ぶっ通しデカチンFUCK](https://moive.pp.ua/index.php/archives/88327/)|![image](https://cdn.up-timely.com/image/30/content/88243/tgfk6kdgmQooB5oUnkDsdAZAxBSV0TOSlXIzD4bP.jpg)|2026-11-17
 
 
-[MORE](/Moodyz/2026-10.md)
+[MORE](/Moodyz/2026-11.md)
 
 ## Caribbeancom
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|103126-001|[肛門クンニの虜になった巨乳美尻の家事代行](https://moive.pp.ua/index.php/archives/87403/)|![image](https://www.caribbeancom.com/moviepages/103126-001/images/l/001.jpg)|2026-10-31
-2|103026-001|[ご奉仕発情マゾ痴女ビッチ](https://moive.pp.ua/index.php/archives/87401/)|![image](https://www.caribbeancom.com/moviepages/103026-001/images/l/001.jpg)|2026-10-30
-3|102926-001|[アニメ声で従順な僕だけのオナメイド](https://moive.pp.ua/index.php/archives/87368/)|![image](https://www.caribbeancom.com/moviepages/102926-001/images/l/001.jpg)|2026-10-29
-4|102726-001|[水曜日のカリビアンコム 『カバンの中身がゴミだらけな女はいとも簡単にヤレる説』](https://moive.pp.ua/index.php/archives/87171/)|![image](https://www.caribbeancom.com/moviepages/102726-001/images/l/001.jpg)|2026-10-27
-5|102626-001|[女優魂 ~魔性の女にドッキリを仕掛けたら~](https://moive.pp.ua/index.php/archives/87173/)|![image](https://www.caribbeancom.com/moviepages/102626-001/images/l/001.jpg)|2026-10-26
-6|102526-001|[妻が真横にいるのにこっそり騎乗位！小悪魔エステ嬢の危険な誘惑](https://moive.pp.ua/index.php/archives/87053/)|![image](https://www.caribbeancom.com/moviepages/102526-001/images/l/001.jpg)|2026-10-25
-7|102426-001|[呼べばすぐ来る都合の良いタダマン](https://moive.pp.ua/index.php/archives/87057/)|![image](https://www.caribbeancom.com/moviepages/102426-001/images/l/001.jpg)|2026-10-24
-8|102326-001|[水曜日のカリビアンコム『彼氏がいないのにコンドームを携帯している女優は簡単にヤレる説』](https://moive.pp.ua/index.php/archives/87050/)|![image](https://www.caribbeancom.com/moviepages/102326-001/images/l/001.jpg)|2026-10-23
-9|102226-001|[THE 未公開 ~シックスナインでセルフイラマチオ6~](https://moive.pp.ua/index.php/archives/86945/)|![image](https://www.caribbeancom.com/moviepages/102226-001/images/l/001.jpg)|2026-10-22
-10|102126-001|[金髪ロシア美女は淫乱女将だった！](https://moive.pp.ua/index.php/archives/86947/)|![image](https://www.caribbeancom.com/moviepages/102126-001/images/l/001.jpg)|2026-10-21
+1|113026-001|[中年オヤジのねっとり調教NTRセックス ~中で出さなきゃ浮気じゃないよ~](https://moive.pp.ua/index.php/archives/88892/)|![image](https://www.caribbeancom.com/moviepages/113026-001/images/l/001.jpg)|2026-11-30
+2|112926-001|[怒涛の連続挿入180分 ~積極的なドスケベお姉さんの連続アクメ~ 後編](https://moive.pp.ua/index.php/archives/88761/)|![image](https://www.caribbeancom.com/moviepages/112926-001/images/l/001.jpg)|2026-11-29
+3|112826-001|[家事代行スレンダー美女の肛門クンニ責め！](https://moive.pp.ua/index.php/archives/88759/)|![image](https://www.caribbeancom.com/moviepages/112826-001/images/l/001.jpg)|2026-11-28
+4|112726-001|[アプリで出会ったクールビューティ痴女が下品な言葉責めでプライド粉砕！](https://moive.pp.ua/index.php/archives/88754/)|![image](https://www.caribbeancom.com/moviepages/112726-001/images/l/001.jpg)|2026-11-27
+5|112626-001|[Ｗ爆乳オフィスレディ ~アフター５の性欲スイッチ~](https://moive.pp.ua/index.php/archives/88750/)|![image](https://www.caribbeancom.com/moviepages/112626-001/images/l/001.jpg)|2026-11-26
+6|112526-001|[和装の蒼井さくらをヤル！](https://moive.pp.ua/index.php/archives/88537/)|![image](https://www.caribbeancom.com/moviepages/112526-001/images/l/001.jpg)|2026-11-25
+7|112426-001|[痴女バディが浮気の証拠を掴みます ~ダメちんぽは杭打ち騎乗位~](https://moive.pp.ua/index.php/archives/88538/)|![image](https://www.caribbeancom.com/moviepages/112426-001/images/l/001.jpg)|2026-11-24
+8|112326-001|[マンコ図鑑 水戸ありさ](https://moive.pp.ua/index.php/archives/88539/)|![image](https://www.caribbeancom.com/moviepages/112326-001/images/l/007.jpg)|2026-11-23
+9|112226-001|[One more time, One more fuck ~撮影直後でも余裕な笹宮えれなにもうひとハメお願いしてみた~](https://moive.pp.ua/index.php/archives/88541/)|![image](https://www.caribbeancom.com/moviepages/112226-001/images/l/001.jpg)|2026-11-22
+10|112126-001|[女優魂 ~ムリムリと言いつつしっかり爆濡れの元芸能人~](https://moive.pp.ua/index.php/archives/88410/)|![image](https://www.caribbeancom.com/moviepages/112126-001/images/l/001.jpg)|2026-11-21
 
 
-[MORE](/Caribbeancom/2026-10.md)
+[MORE](/Caribbeancom/2026-11.md)
 
 ## Ideapocket
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|IPVR-393|[青春タイムリープVR　近いようで遠い掴めそうで掴めないノスタルジックな清純少女と制服性交](https://moive.pp.ua/index.php/archives/87369/)|![image](https://cdn.up-timely.com/image/4/content/87320/J9tgBC9iQn7ybNuK2oXpKYdL6QKzLDI978DIbwDT.jpg)|2026-10-28
-2|IPBZ-025|[配信限定：ナチュポケ　ありのまま解禁　REC：堀北桃愛　あの30,000人が応募した日本一可愛い学生 ミスコンファイナリストのハメ撮り](https://moive.pp.ua/index.php/archives/87156/)|![image](https://cdn.up-timely.com/image/4/content/87804/s2wYfQO8Mqp6wu3Qq6sYmu6nrb5QlVqbMLtgOVLV.jpg)|2026-10-25
-3|IPVR-389|[Jcupおっぱい×美人起業家×天井特化　最上級にイイ女“ひなの花音”に甘やかされ弄ばれ痴女られる世界](https://moive.pp.ua/index.php/archives/86829/)|![image](https://cdn.up-timely.com/image/4/content/87167/7pwW8XY5PhJ8ml1Bquattt9JRgrdL1VKAySUV48R.jpg)|2026-10-16
-4|IPZZ-970|[エステ店に就職が決まったおっとり清楚な僕の彼女はクズ客に跨り施術を強要され勃起チ◯ポを布越し挿入され吐息を漏らし自ら腰を振りながら嬉し顔で何度も背徳絶頂するふしだらエステティシャンになっていました。](https://moive.pp.ua/index.php/archives/86800/)|![image](https://cdn.up-timely.com/image/4/content/87560/AN0HHJeHFtLvcb1bdkwn5EA1fwO7WCb2W4SZ2o9E.jpg)|2026-10-13
-5|IPZZ-935|[服役していたレ×プ犯の義父が6年ぶりに出所…同居を余儀なくされた私は夫が不在の数時間、長い獄中禁欲生活で性欲が溜まりまくった絶倫義父に毎日、毎日、何発も何発も種付けレ×プされています。](https://moive.pp.ua/index.php/archives/86782/)|![image](https://cdn.up-timely.com/image/4/content/87557/93TCrLY4u58M4UgOrPoPw3sJM7LdpPzuxDIP1WBn.jpg)|2026-10-13
-6|IPZZ-985|[関西でハマったM性感の推し嬢が東京の俺の家に転がり込んできた件 前立腺が泣いて悦ぶ奇妙なメスイキ同居生活](https://moive.pp.ua/index.php/archives/86776/)|![image](https://cdn.up-timely.com/image/4/content/87564/SSBWFDhySv8G0blQNcrcuvjrKQVH7L5gEXOqQ95i.jpg)|2026-10-13
-7|IPZZ-973|[元芸能人お姉さんがマイクをチ◯ポに持ち替えておしゃぶり舐める丁寧フェラチオと凄まじい顔面ザーメンシャワー](https://moive.pp.ua/index.php/archives/86725/)|![image](https://cdn.up-timely.com/image/4/content/87562/H1KVGRMrVbFKyHrcExvLF2vg3zyYpPPwpfLFDNGq.jpg)|2026-10-13
-8|IPOK-037|[AVで最も抜けるフェラは顔が美人に限る アイポケ厳選 神ビジュフェラチオ27名 100発8時間](https://moive.pp.ua/index.php/archives/86705/)|![image](https://cdn.up-timely.com/image/4/content/87570/UceHV9Xci1ueSR77cijBwG5FLjTNkyFmqoROHnDv.jpg)|2026-10-13
-9|IPZZ-989|[現役保育士さんだからできる 褒め・肯定・甘やかし・お叱りの母性四重奏 あなたを赤ちゃんにさせるバブみ同棲オナサポ](https://moive.pp.ua/index.php/archives/86693/)|![image](https://cdn.up-timely.com/image/4/content/87567/MmcyKBxBXpYpRMHk7jjAAjTByS70AKnWzDo3Pqay.jpg)|2026-10-13
-10|IPOK-035|[AIが導き出したこの世で一番みっともなくエロい姿ー。ハイクラス美女の美麗イキ顔と卑猥ハメシロを同時堪能 オナニー特化アングル100本番](https://moive.pp.ua/index.php/archives/86682/)|![image](https://cdn.up-timely.com/image/4/content/87568/ffd67ikm7U4vlkiLrPCBzQElhw8GlA5dCZcsu3jQ.jpg)|2026-10-13
+1|IPVR-409|[奇跡のコラボWキャスト　MOODYZ専属 小野六花×IDEAPOCKET専属 佐々木さき　リアルガチ親友コンビがシロウト童貞さんお宅訪問　一泊二日のお泊まりいちゃシコ筆おろしファン感謝祭](https://moive.pp.ua/index.php/archives/88442/)|![image](https://cdn.up-timely.com/image/4/content/88144/niacZwtI3lmCncHaXg4njdGCTeu4cDywOKPJylsN.jpg)|2026-11-19
+2|IPVR-399|[お慕い申し上げるご主人様のご要望とあらば完全合意の従順ドMメイドをヤリたいときに即尺即ハメ中出しち●ぽ躾](https://moive.pp.ua/index.php/archives/88420/)|![image](https://cdn.up-timely.com/image/4/content/87428/l745wqTbqNLeARZfHyQrDxDXTFWNnHYJYY3Wcu4b.jpg)|2026-11-19
+3|IDPC-009|[元芸能人の看護師お姉さん ファンだった患者の相性抜群チ●ポと 暴走ピストンに仕事中にも関わらずイキすぎてしまう](https://moive.pp.ua/index.php/archives/88183/)|![image](https://cdn.up-timely.com/image/4/content/88053/UEAt9M6pluRV3aV3huz0y51bom4gvR9laJ2sqxRR.jpg)|2026-11-10
+4|IPZZ-984|[デビュー1000日目にして さくらわかな、絶頂リミッター解除ー。](https://moive.pp.ua/index.php/archives/88174/)|![image](https://cdn.up-timely.com/image/4/content/88040/hPqVSG21BctqT9e0EiFk1CfQWEDB2tFET3ePVlnQ.jpg)|2026-11-10
+5|IDPC-032|[FIRST IMPRESSION 197 ライヴとグラビアに青春を捧げてきた正統派アイドル 元芸能人が大大大緊張、決意のAV出演ソロデビュー](https://moive.pp.ua/index.php/archives/88173/)|![image](https://cdn.up-timely.com/image/4/content/88048/BcBLHSObiO6Sp24UKBg53PzhOzS3HX70ZrKmUHS7.jpg)|2026-11-10
+6|IDPC-008|[新社会人22歳、サイレントレ×プ ～周囲にバレるのが怖くてイキながら声を押しころす私～](https://moive.pp.ua/index.php/archives/88141/)|![image](https://cdn.up-timely.com/image/4/content/88043/y2eJ6wtcayHPNWBOpe8CR85km5r7oCmgLzRrNQo8.jpg)|2026-11-10
+7|IDPC-002|[向かいの部屋に引っ越してきたボンテージお姉さんにアブノーマルにされてみたい](https://moive.pp.ua/index.php/archives/88125/)|![image](https://cdn.up-timely.com/image/4/content/88044/MeWmM5NCzqxRjrfFBJIM4sVnO8A30ZlAUmQXGUmu.jpg)|2026-11-10
+8|IPOK-041|[乳首とチ●ポはセットで責められたい！アイポケ美女28名に見つめられながら95発射精される至福の乳首責めBEST](https://moive.pp.ua/index.php/archives/88105/)|![image](https://cdn.up-timely.com/image/4/content/88050/Ipieo6DjEOhc0AwaxmeWd7JKEM3yZJMKjvqxxtsG.jpg)|2026-11-10
+9|IDPC-006|[高嶺の受付嬢とデートしたらまさかの逆お持ち帰り！？ 普段のおっとりさとギャップあるふしだらなベロキスと騎乗位で 朝まで痴女られ続けた](https://moive.pp.ua/index.php/archives/88100/)|![image](https://cdn.up-timely.com/image/4/content/88052/0FyRL7Tv9JIyDw74af2NjmzbN5DzDFkKmsx2dFip.jpg)|2026-11-10
+10|IPZZ-968|[ナマと騎乗位が大好きなギャルは陰キャの絶倫デカチン目当てで今日も隣家へ入り浸る](https://moive.pp.ua/index.php/archives/88099/)|![image](https://cdn.up-timely.com/image/4/content/88046/LDSZLgp4Cy7NqHr5RZiG3ce6mgHDS1jBjXLoohGD.jpg)|2026-11-10
 
 
-[MORE](/Ideapocket/2026-10.md)
+[MORE](/Ideapocket/2026-11.md)
 
 ## Fitch
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|JFB-516|[西條るり Fitch出演9タイトル収録 8時間BEST](https://moive.pp.ua/index.php/archives/87039/)|![image](https://cdn.up-timely.com/image/12/content/87710/YaOzO1aXMV0OagWQ5DVflUWUYI4jdW91lZ66y3Tb.jpg)|2026-10-20
-2|FPRE-246|[【完全主観】 顔面性器お姉さんに童貞を奪われ密着ナマ交尾に溺れた夏の終わり](https://moive.pp.ua/index.php/archives/87037/)|![image](https://cdn.up-timely.com/image/12/content/87709/UDRR5IwPnzttviNmMVrkjeMkOsU8XgJNdvwwP5f5.jpg)|2026-10-20
-3|NYB-024|[乳首がもの凄く感じ過ぎてお潮が漏れちゃう！豊満むっちりド淫乱シリーズ 190分BEST](https://moive.pp.ua/index.php/archives/87018/)|![image](https://cdn.up-timely.com/image/12/content/87712/ROj3bYbkJepaIzFsbfgWedCcjxXfnqhO4zR5Ox6P.jpg)|2026-10-20
-4|MANX-035|[絶叫部屋 壊れるまでイカサレまくる監禁強制絶頂](https://moive.pp.ua/index.php/archives/86994/)|![image](https://cdn.up-timely.com/image/12/content/87711/USdsz6Wx96xglog8hDlvy5txTlLlqpLmoUEmSvoa.jpg)|2026-10-20
-5|JFB-517|[色気溢れ出すFitch専属・海老咲あお 12時間全SEX初女優BEST](https://moive.pp.ua/index.php/archives/86401/)|![image](https://cdn.up-timely.com/image/12/content/87440/nxiv8iG4xUgucLGQAHfL1bC0yBGqgsHv80dKSiix.jpg)|2026-10-06
-6|NIMA-085|[実写版！！ボタンを押しただけなのに…](https://moive.pp.ua/index.php/archives/86392/)|![image](https://cdn.up-timely.com/image/12/content/87436/sIVP4RsJJ1RcIA8SvAvYNbfGwUkxRwHjJElOEqr2.jpg)|2026-10-06
-7|JUFE-631|[緊縛解禁！白い柔肌を縛り上げる令嬢緊縛](https://moive.pp.ua/index.php/archives/86376/)|![image](https://cdn.up-timely.com/image/12/content/87438/ESJbhQ5HCX3rqrug3dzvUcwe2MuynCFhEtGcXCEH.jpg)|2026-10-06
-8|DEAB-008|[将来を熱望された女子バスケットボール選手 小谷アリサAVデビュー](https://moive.pp.ua/index.php/archives/86353/)|![image](https://cdn.up-timely.com/image/12/content/87439/xlqvrM3LpwdTwmV33QolMhlpfuYBcg5zMGowaSEw.jpg)|2026-10-06
+1|JUFE-632|[緊縛解禁！白い柔肌を縛り上げる令嬢緊縛](https://moive.pp.ua/index.php/archives/88372/)|![image](https://cdn.up-timely.com/image/12/content/88190/lwBDwQurX9SDl2Rmxu9olyAcIghdSQbrCiIpC05X.jpg)|2026-11-17
+2|DEAB-009|[初めてのポルチオ開発！美しき天才ピアニスト汁だく潮吹き痙攣絶頂！！](https://moive.pp.ua/index.php/archives/88369/)|![image](https://cdn.up-timely.com/image/12/content/88186/zd0bNUO436Ea6rVFJCYH1sgxRGgCkIWCJfehVlTU.jpg)|2026-11-17
+3|NYB-025|[天然神乳BODY櫻木みなと！ Fitch出演全作品全SEX 240分BEST](https://moive.pp.ua/index.php/archives/88306/)|![image](https://cdn.up-timely.com/image/12/content/88189/qs5dVbN11vwTsaabbhJIxVVSNKf4U2orzxUp1fbw.jpg)|2026-11-17
+4|FPRE-249|[午前２時、性欲を発散するため動き出す。 都内一人暮らしＯＬの家に潜む寄生おやじ](https://moive.pp.ua/index.php/archives/88218/)|![image](https://cdn.up-timely.com/image/12/content/88188/53ej9HUsPOxStU5fWOavOuaVRC0GTY63GnUNNDUF.jpg)|2026-11-17
+5|MANX-036|[新 究極主観JOI 7日間淫語コントロールされる淫乱変態育成ver](https://moive.pp.ua/index.php/archives/88215/)|![image](https://cdn.up-timely.com/image/12/content/88185/iGDE0JZ5awLctm1VipHIfBua1sUjuUg7TmQ9fH0r.jpg)|2026-11-17
+6|FCVR-084|[【Fitch高画質8K肉感VR】全部おまかせ！癒されたい大人の為のボクちゃん専用甘やかしママ](https://moive.pp.ua/index.php/archives/87857/)|![image](https://cdn.up-timely.com/image/12/content/87437/qDtcDLpwO8SzoA7hZY9pkW6NSgowBkIyZZiWDtB8.jpg)|2026-11-05
+7|JUNY-160|[幸せなはずの結婚生活に疑問を感じた元水泳インストラクターの童顔むっちり人妻が夫が留守の間に1度限りのAVデビュー！](https://moive.pp.ua/index.php/archives/87712/)|![image](https://cdn.up-timely.com/image/12/content/87917/S9TzlnWRnbThXogtEK6zipEVJ49sgxpmmX7Ecc0U.jpg)|2026-11-03
+8|JUFE-633|[オヤジのハメ撮りドキュメント ねっとり濃厚に貪り尽くす体液ドロドロ汗だく性交](https://moive.pp.ua/index.php/archives/87671/)|![image](https://cdn.up-timely.com/image/12/content/87914/zGeZSDrzYyCAaY9gAf4qSK6qWPTaz7ozS4yXPwOq.jpg)|2026-11-03
+9|JFB-520|[悪魔的スローな射精コントロール じっくり肉棒ペットを弄ぶ肉感痴女 7タイトル 8時間2ndBEST](https://moive.pp.ua/index.php/archives/87667/)|![image](https://cdn.up-timely.com/image/12/content/87918/GzI9vzpx1XaRkJHPf7X416fjLQR1FLcnKs3xldP4.jpg)|2026-11-03
+10|JFB-521|[オヤジの媚薬濃縮ザーメン中出し輪姦 4タイトル 4時間BEST](https://moive.pp.ua/index.php/archives/87661/)|![image](https://cdn.up-timely.com/image/12/content/87913/KSvkSEcJ1H6OXXQRwyV6ZJZWDPx030dRU0YBFpTH.jpg)|2026-11-03
 
-[MORE](/Fitch/2026-10.md)
+
+[MORE](/Fitch/2026-11.md)
 
 ## HHH-AV
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|HUNTC-678|[『この中（パンツ）で射精する勇気ある？』『えっ！？ここで？』スリルを求める小悪魔クラスメイト女子の危険な遊び！授業中、休み時間…周囲にバレないようにスカートでチ○ポを隠しながらパンツ内射精要求！2　『いっぱい精子出して！この中で受け止めてあげる！』](https://moive.pp.ua/index.php/archives/87351/)|![image](https://cdn.up-timely.com/image/29/content/87884/XbRD3nRaFwFEv4iD8jNbdtllhsDcYIpV4qCBPeG5.jpg)|2026-10-27
-2|HUNTC-676|[帰宅後30秒で『お帰り』からの即挿入！ボクの家が問題児女子生徒のたまり場になってしまい次々と教え子相手にハメまくり！中出ししまくり！7](https://moive.pp.ua/index.php/archives/87330/)|![image](https://cdn.up-timely.com/image/29/content/87889/8h0RB1QXtcLfJRuoUPEzL8a9nKPq6Ape6Q82RUSe.jpg)|2026-10-27
-3|ROYD-364|[清楚で超内気な義妹を連日チクハラしてたら超敏感早漏体質になってイキまくり！下品な顔してイキまくる変態女子に豹変。](https://moive.pp.ua/index.php/archives/87323/)|![image](https://cdn.up-timely.com/image/29/content/87877/J0Vks6wWaF2OQ6RPXjWxh47TUjOdp9AVYMk081Di.jpg)|2026-10-27
-4|ROYD-361|[豊満巨乳な義姉に筆下ろしされたボクは・・・家中ひたすら追いかけまわして超絶高速ピストン！勃起しなくなるまで何度だって中出し大・痙・攣FUCK](https://moive.pp.ua/index.php/archives/87306/)|![image](https://cdn.up-timely.com/image/29/content/87874/rlOUk6mPLP0zxtJjkxIX5MhLs1B1OJMYB7crB4Qp.jpg)|2026-10-27
-5|HUBLK-082|[大量飲尿！肛門クパァ！嘔吐イラマ！隅々まで精密検査致します。3ツ穴絶望人間ドック](https://moive.pp.ua/index.php/archives/87300/)|![image](https://cdn.up-timely.com/image/29/content/87879/uxFcNaTm7gYML0UFs3yjvF4rR0gW04Fg0b2ZlIgL.jpg)|2026-10-27
-6|ROYD-369|[「誰か来たら私の人生終わっちゃうけど、気持ち良すぎてもう…」という心の声が聞こえる僕は、高圧的な女上司だけど、中身は破滅願望しかない巨乳美女をいつバレてもおかしくない場所でハメまくってやった。](https://moive.pp.ua/index.php/archives/87286/)|![image](https://cdn.up-timely.com/image/29/content/87873/LiCVMAQVKRIIhySavaa44KuxMIo2lnZdxGxXGzmF.jpg)|2026-10-27
-7|HUNTC-554|[放課後のHOW TOセックス講座！放課後、ヤリマン女子が正しく気持ち良いセックスのやり方を教えてくれる！そして講座に必要不可欠なチ○ポ役に指名されたボク！！](https://moive.pp.ua/index.php/archives/87274/)|![image](https://cdn.up-timely.com/image/29/content/87886/N1KX1OoAh2Q6NAh4nNWHb5oHX8GBkeeYa5tSppK1.jpg)|2026-10-27
-8|HUNTC-575|[童貞の理想が叶う夢の1泊2日。童貞専門同棲派遣サービス　童貞のボクが女子と同棲生活。](https://moive.pp.ua/index.php/archives/87258/)|![image](https://cdn.up-timely.com/image/29/content/87878/ImxhbLvQeDXBRFR8onywdJTSR2XWl7kDAmqXpUcm.jpg)|2026-10-27
-9|HHF-116|[えっ！？80％？なにこの数字？ヤレる確率が可視化されてボクだけに見える世界！男の夢が実現する240分BEST!!](https://moive.pp.ua/index.php/archives/87247/)|![image](https://cdn.up-timely.com/image/29/content/87880/jmTLclAX8tSsuq60nc5JqCLR8LRqD8DmIlcD6Ukk.jpg)|2026-10-27
-10|HUNTC-624|[いつでもドコでも呼んだらすぐ来てくれる都合の良い穴モテ地味巨乳はボクの最高のセフレ！](https://moive.pp.ua/index.php/archives/87235/)|![image](https://cdn.up-timely.com/image/29/content/87882/Oak3K3NPQbU0nzyJyee2Gu90u2xABgVrOTGvLx5u.jpg)|2026-10-27
+1|HUBLK-084|[放課後首絞めイラマ大量失禁4](https://moive.pp.ua/index.php/archives/88742/)|![image](https://cdn.up-timely.com/image/29/content/88393/hMJmM3TKb7EyzjuRlPBuR5bv6MB6cK5tfbID4gSB.jpg)|2026-11-24
+2|HHF-120|[狭い密室に充ちる熱い生息と汗ばむ生肌。濃厚密着テント内セックスBEST２](https://moive.pp.ua/index.php/archives/88729/)|![image](https://cdn.up-timely.com/image/29/content/88388/bNTDZBjb4A5Bt7LXyML1x3PgHX87M1urKDUCgtFa.jpg)|2026-11-24
+3|ROYD-373|[ゲリラ豪雨でズブ濡れ女子〇生達の中にボク1人　濡れ透け爆乳に理性崩壊してザーメンどしゃぶり中出し](https://moive.pp.ua/index.php/archives/88725/)|![image](https://cdn.up-timely.com/image/29/content/88381/wPHib9ZZXtkhgIJh9mvwn4Vlc301uxJamBbEFUwa.jpg)|2026-11-24
+4|ROYD-376|[ボクの家に転がり込んだ超お嬢様女子〇生　美乳エロ尻わがまま性格　理性破壊されてハメ狂う中出し性活](https://moive.pp.ua/index.php/archives/88715/)|![image](https://cdn.up-timely.com/image/29/content/88383/0Mhgik6c84nrKZR0rk708JixBkyJ5LBNkVrrjbax.jpg)|2026-11-24
+5|HUNTC-692|[心の声×布越し1mmの心理戦！2　ヤバイ！挿れたいかも…（心の声）絶対エッチさせないと噂の小悪魔美人エステティシャンが心変わりするまでの本音（心の声）が聞こえてくる超エッチな新感覚メンズエステ！](https://moive.pp.ua/index.php/archives/88714/)|![image](https://cdn.up-timely.com/image/29/content/88386/ys7GFA3UPApaWevRMYKmvafAKB7ARZm1v0eRsR4Q.jpg)|2026-11-24
+6|HUBLK-083|[集団時間停止レ×プ 病院編](https://moive.pp.ua/index.php/archives/88691/)|![image](https://cdn.up-timely.com/image/29/content/88397/X4q7JnSdNP8dF5meVwPi9dKuNXWssnGH3eof0rWS.jpg)|2026-11-24
+7|ROYD-380|[無防備に黒パンストを見せつける姉ちゃんのデカ尻を揉み倒して中出ししてしまった僕。](https://moive.pp.ua/index.php/archives/88686/)|![image](https://cdn.up-timely.com/image/29/content/88379/d81GsAQaM0VYc3Rv4ZTkHYzzqYMmAsJtgWvOfrkE.jpg)|2026-11-24
+8|HHF-119|[リピート率No.1のエステ嬢には絶対に射精保証がついている!!夢のディープ施術でドキドキハラハラ240分BEST!!](https://moive.pp.ua/index.php/archives/88673/)|![image](https://cdn.up-timely.com/image/29/content/88396/xN4JOuk1yKCtSDDNgSpRppR4917ZJfGemXK66WAs.jpg)|2026-11-24
+9|HUNTC-606|[レイプ直後のボロボロ女子を慰め、おこぼれセックスを頂くつもりだったが、実は超ドM女子で「足りない…もっとして」と逆に迫られた。人気のない場所で犯されている顔見知りの女子を発見するもなにも出来ないボク。しかし男たちが去ったあと声をかけ安心させ近づくも…](https://moive.pp.ua/index.php/archives/88660/)|![image](https://cdn.up-timely.com/image/29/content/88389/PSd50XEtH5KJ7ywk8v0m0e0euLTA9AwY8RrSOONc.jpg)|2026-11-24
+10|ROYD-371|[脱いだら凄い豪快肝っ玉母ちゃんに勃起バレしてしまい、口説いたら女になったかーちゃんと種付けセックス](https://moive.pp.ua/index.php/archives/88654/)|![image](https://cdn.up-timely.com/image/29/content/88382/G5oKslhIWmLdvzd3gCiIHwJkPXT5x5mZKKE0bQkB.jpg)|2026-11-24
 
 
-[MORE](/HHH-AV/2026-10.md)
+[MORE](/HHH-AV/2026-11.md)
 
 ## Honnaka
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|HNMG-006|[【本中配信限定】 僕が彼女の浮気を知ったきっかけのハメ撮り動画をお見せします  昔の集まりに行って朝まで帰ってこなかった婚約者のあの日の中出しハメ撮り](https://moive.pp.ua/index.php/archives/87348/)|![image](https://cdn.up-timely.com/image/25/content/87861/kKCZ6y9eWPmxCBiTNvkihg4qesZW7JmZ9mlIQQPt.jpg)|2026-10-27
-2|HNDB-286|[松本いちか6th 全部中出し本中BEST480分 いちか沼　君から一生抜け出せない](https://moive.pp.ua/index.php/archives/87316/)|![image](https://cdn.up-timely.com/image/25/content/87863/PO9c5gCSnHCzyb3aBvGFa7NypdnE1A6GoMmP09y0.jpg)|2026-10-27
-3|HMN-922|[絶倫義父の言いなり即ズボオナホになって追撃中出しで何度も何度もイカされているワタシ…](https://moive.pp.ua/index.php/archives/87314/)|![image](https://cdn.up-timely.com/image/25/content/87864/2lFyLkFOpwCODDZhMOGD6IleCFVHuVB4lYIFaAF5.jpg)|2026-10-27
-4|HMN-905|[全裸転校生　おっぱい丸出し、マ〇コ丸出しで服を着用しない風習がある村からやってきた転入生女子の無自覚誘惑から始まるクラス全員の男子と中出ししまくり学園性活](https://moive.pp.ua/index.php/archives/87291/)|![image](https://cdn.up-timely.com/image/25/content/87867/xyB0qtsGSClDTogsBFf3dxOiKm27uJ4JmdtR0TuJ.jpg)|2026-10-27
-5|HMN-906|[M男専用相談室　弱っちいM男でもいいんだよ　私のマ〇コに性癖を解放してと中出しを誘う母性痴女](https://moive.pp.ua/index.php/archives/87275/)|![image](https://cdn.up-timely.com/image/25/content/87865/krTa6J1frBaUsz526SpgPMkFKSSFo5LMGt9StTh5.jpg)|2026-10-27
-6|HMN-921|[「わたし、もう子どもじゃないから」教師の俺のことを好きすぎて告白してきたが、教師と生徒という関係だったのでフッた元教え子が 大人になって、綺麗になって再告白。大人になった元教え子と朝までホテルで中出ししまくった。](https://moive.pp.ua/index.php/archives/87248/)|![image](https://cdn.up-timely.com/image/25/content/87866/r1QJ9ASkYpRkVFCzVkFqzfFTRQzgkD7j3D2HqyJT.jpg)|2026-10-27
-7|HNVR-180|[僕は廃部寸前の射精競技部の救世主！？　全国射精センバツ大会優勝を目指した12人の女子と男は僕ひとり、ひと夏の超青春中出しハーレム](https://moive.pp.ua/index.php/archives/87320/)|![image](https://cdn.up-timely.com/image/25/content/86024/xEVpo8JR5mftBBIjMCy5rITDFqPlKZMxRLqwgnKG.jpg)|2026-10-26
-8|HNDS-084|[本中大共演　完全版　今日、中出ししまくる全裸運動会！未公開ナマ着替え＆初出しお宝シーン収録スペシャル！](https://moive.pp.ua/index.php/archives/87045/)|![image](https://cdn.up-timely.com/image/25/content/87738/dzEFm8jXbz5XNWk6InhGyYBaWv5YAuXgDTJf6m3L.jpg)|2026-10-20
-9|HMN-919|[ザコ乳首が弟にバレちゃって… バカにされながらさんざんこねくり回され何度も乳首イキ中出しされる敏感お姉ちゃん](https://moive.pp.ua/index.php/archives/87021/)|![image](https://cdn.up-timely.com/image/25/content/87741/agS7wWnt5pE0LlCh05HdN11k8wyui33XXJ2txd36.jpg)|2026-10-20
-10|HMN-917|[終電逃し、朝起きたらハーレム同期女子 普段はお堅いスーツ姿の 2 人が、僕にだけ見せる無防備な部屋着と無邪気な素顔。 すっぴん、混浴、ハーレム中出しSEX に明け暮れる週末巣ごもりお泊りDAY](https://moive.pp.ua/index.php/archives/87013/)|![image](https://cdn.up-timely.com/image/25/content/87736/SUYXSPTwMjN37si4N7GP8iHyfqz3gALnNPG9zIXH.jpg)|2026-10-20
+1|HNVR-206|[破滅キメセクエステ　ブライダルエステに行ったら振った元カノが営む店だった！結婚前に幸せぶち壊す中出しガンギマリ逆NTR](https://moive.pp.ua/index.php/archives/88827/)|![image](https://cdn.up-timely.com/image/25/content/87630/IdKIDCBotmlDFa3p7ZdfpYPj3WNbN8NoFxSTj9rj.jpg)|2026-11-26
+2|HNVR-204|[搾精姉妹　ある山奥に棲む神の遣いの狐姉妹。願いを叶えるかわりに、極限まで精子を搾り採られるという伝説があるらしい](https://moive.pp.ua/index.php/archives/88608/)|![image](https://cdn.up-timely.com/image/25/content/87471/9o9i6obkwbCoYhhX36wsnK64FlmBJC3LqJaChj04.jpg)|2026-11-25
+3|HMN-913|[弟の学費のために町工場で働く私は、工場勤務の汗だくオヤジの巨漢プレス中出し性処理を拒むことはできません。](https://moive.pp.ua/index.php/archives/88741/)|![image](https://cdn.up-timely.com/image/25/content/88368/1btBAc3bG9gq8EooDNjjJ47eXE0PHfhqApHKNfXZ.jpg)|2026-11-24
+4|HNMG-003|[【本中配信限定】 一杯（眠剤+媚薬入り）奢らせてくれませんか？ 美少女限定眠姦キメセク中出し](https://moive.pp.ua/index.php/archives/88680/)|![image](https://cdn.up-timely.com/image/25/content/88372/k4WTOV0udkmj757WmyIeURfhKOBMwbnbo8bz0mBi.jpg)|2026-11-24
+5|HMN-916|[【完全主観】 童貞だと知った途端、 あきらかツンデレ淫語でメロついてくるマネージャーを夢の都合のイイ即ハメペット化！ 性欲解消ズボズボ中出しし放題１３発](https://moive.pp.ua/index.php/archives/88666/)|![image](https://cdn.up-timely.com/image/25/content/88364/aJYxTReH4uYXpExj6U9eWYlSKKwChyaHJz2Md7cS.jpg)|2026-11-24
+6|HMN-928|[朝起きたらいつも厳しい先輩が無防備すっぴんで甘えてきた！仕事とは違う素の顔のギャップに興奮して出社前に中出しSEX](https://moive.pp.ua/index.php/archives/88655/)|![image](https://cdn.up-timely.com/image/25/content/88363/a9qfcLxXaO9POPCLNXHyCxA12AxeaSyOLsP7Bbt4.jpg)|2026-11-24
+7|HNDB-288|[七瀬アリス　本中３rd BEST 艶麗](https://moive.pp.ua/index.php/archives/88632/)|![image](https://cdn.up-timely.com/image/25/content/88365/eyP6Cp6AVSQVX8w7xZTnqMqEorYxDf3maTHfQYp0.jpg)|2026-11-24
+8|HMN-924|[赤ちゃんプレイ、ワンちゃんプレイ、S女プレイ… 僕好みの中出しプレイに全部付き合ってくれた彼女](https://moive.pp.ua/index.php/archives/88578/)|![image](https://cdn.up-timely.com/image/25/content/88367/RbNNzY7tplKIJ5aHhWEkuOIuHyaenu1fLrh0pf4x.jpg)|2026-11-24
+9|HNVR-200|[媚薬アロマ充満ハーレムサウナ室](https://moive.pp.ua/index.php/archives/88443/)|![image](https://cdn.up-timely.com/image/25/content/87473/U5hoR47G0IvmnT39glAPAcozAmS5IT7dSyD5duJW.jpg)|2026-11-20
+10|HMN-931|[女性専用シェアハウスに女装して入居した僕。女子として生活したから体験できたラッキーエロ体験！](https://moive.pp.ua/index.php/archives/88360/)|![image](https://cdn.up-timely.com/image/25/content/88227/rDV6Q5ovqll7rSrXPVhnmpagK4k3Y990UPtFFO19.jpg)|2026-11-17
 
 
-[MORE](/Honnaka/2026-10.md)
+[MORE](/Honnaka/2026-11.md)
 
 ## Oppai
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|PPPE-449|[彼女のお姉さんは巨乳と中出しOKで僕を誘惑](https://moive.pp.ua/index.php/archives/87032/)|![image](https://cdn.up-timely.com/image/20/content/87734/8ygyd8iebCLvHPiBcOn8CvAXnZLe6MrTV5EUDtW0.jpg)|2026-10-20
-2|PPBD-324|[スペンス乳腺開発クリニック8タイトル大ボリューム480分BEST Vol.9](https://moive.pp.ua/index.php/archives/87028/)|![image](https://cdn.up-timely.com/image/20/content/87732/nKwprmbA82HHRyuPTrbwK7vzmqPP7oj4fydUuz62.jpg)|2026-10-20
-3|PPPE-447|[借金漬けになった夫の身代わりになる巨乳若妻。連日連夜チクハラ調教の果て中出し求める乳首奴隷に堕ちるまで…。](https://moive.pp.ua/index.php/archives/87020/)|![image](https://cdn.up-timely.com/image/20/content/87730/bnZpwQFA7pmSB5gpJRS9bOSSkJLpJ5772Zt8jyYD.jpg)|2026-10-20
-4|PPPE-451|[僕の巨乳彼女がDQN達に媚薬を使って犯されブリブリ精子が逆流するまで中出しされるキメセク姿を見て勃起した](https://moive.pp.ua/index.php/archives/87000/)|![image](https://cdn.up-timely.com/image/20/content/87733/GKyfQsa4cABDtBhmc81qpqUlsr7HWhyAxEEADH5T.jpg)|2026-10-20
-5|PPPE-453|[スペンス乳腺開発クリニックspecial](https://moive.pp.ua/index.php/archives/86955/)|![image](https://cdn.up-timely.com/image/20/content/87735/ILYSHH7WRMEr90gQ4KEQPXw9wsUzCpskwbXr2SBI.jpg)|2026-10-20
-6|PPPE-455|[全裸巨乳家政婦](https://moive.pp.ua/index.php/archives/86951/)|![image](https://cdn.up-timely.com/image/20/content/87731/aItIqSKK2eE4kkw3cOTF1HL9w8vcC18w1CYVkbWk.jpg)|2026-10-20
+1|PPPE-458|[中山ふみかパイズリMANIAX 全コーナーパイズリ保証7シチュエーション](https://moive.pp.ua/index.php/archives/88311/)|![image](https://cdn.up-timely.com/image/20/content/88216/ePunEOgNUIMAGPHnNE1oBUBETLnmucUKxusBe4g6.jpg)|2026-11-17
+2|PPPE-460|[入社前ワイセツ健康診断【セクハラ触診・麻酔昏睡中出し・意識混濁串刺しレ×プ】](https://moive.pp.ua/index.php/archives/88278/)|![image](https://cdn.up-timely.com/image/20/content/88221/HIJj2aBlCR7iMfzppkqltgrSb1DrqpgBoHwokpau.jpg)|2026-11-17
+3|PPPE-454|[ハングオーバー!目が覚めたら隣に知らない巨乳美女!そして二人とも裸…](https://moive.pp.ua/index.php/archives/88252/)|![image](https://cdn.up-timely.com/image/20/content/88215/KbxwzjnnJxiRvQMfxZQusKd5u2IqGkuVdDHgZanT.jpg)|2026-11-17
+4|PPPE-448|[笑顔ヨシ！身体ヨシ！巨乳痴女ギャルエステ無制限射精OK中出し種搾りフルコース](https://moive.pp.ua/index.php/archives/88238/)|![image](https://cdn.up-timely.com/image/20/content/88217/XBxwdr0dsXfhMYiExFTpTOcRmyTq0wVX8w0e00qo.jpg)|2026-11-17
+5|PPPE-456|[彼女のお姉さんは巨乳と中出しOKで僕を誘惑](https://moive.pp.ua/index.php/archives/88223/)|![image](https://cdn.up-timely.com/image/20/content/88222/N0SJ5oNh2ljZ5UbKo89zSfJQOQVqfU2yEudKgL28.jpg)|2026-11-17
+6|PPPE-457|[スペンス乳腺開発クリニック](https://moive.pp.ua/index.php/archives/88216/)|![image](https://cdn.up-timely.com/image/20/content/88219/9JDSkqYRUlQbEQmul66Yot1ohGEwL0wOVL4fkUQa.jpg)|2026-11-17
+7|PPPE-459|[会いに行けちゃう現役セクキャバ嬢 超有名優良店在籍!人気嬢AVデビュー](https://moive.pp.ua/index.php/archives/88202/)|![image](https://cdn.up-timely.com/image/20/content/88220/aCukwTfajblUD5OFu74JRXtOm1DsS4gQVxLVtfuC.jpg)|2026-11-17
 
-[MORE](/Oppai/2026-10.md)
+[MORE](/Oppai/2026-11.md)
 
 ## NAGAE-STYLE
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|NSFS-523|[AIリマスター版 やられたい女たち 私を輪●してください](https://moive.pp.ua/index.php/archives/86334/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-523.jpg)|2026-10-27
-2|nagst-027|[【配信限定】巨尻巨乳の豊満なカラダ 夏川あゆみ ベスト](https://moive.pp.ua/index.php/archives/86276/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/nagst00027_4.jpg)|2026-10-27
-3|NSFS-520|[熟母41 ～夫に捨てられ、孤独に濡れる熟れた肉体～](https://moive.pp.ua/index.php/archives/86275/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-520_fin_ol-1.jpg)|2026-10-27
-4|NSFS-521|[上司と部下の妻27 ～夫の罪を背負う、白き肉体～](https://moive.pp.ua/index.php/archives/86274/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/1026-01.jpg)|2026-10-27
-5|NSFS-522|[夫は知らない妻の秘密の痴惑行為 年下を痴●誘惑する妻](https://moive.pp.ua/index.php/archives/86270/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/1026-01.jpg)|2026-10-27
-6|NSFS-517|[夫婦人質事件 夢の田舎移住計画、奪われた尊厳と妻の肉体…](https://moive.pp.ua/index.php/archives/86309/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-517.jpg)|2026-10-13
-7|NSFS-519|[あなたの嫌うあの人と・・ベストVOL.3 愛する夫のために肉体を捧げる](https://moive.pp.ua/index.php/archives/86299/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-519_fin-1.jpg)|2026-10-13
-8|NSFS-518|[投稿実話 妻がまわされた ベスト版 vol.7](https://moive.pp.ua/index.php/archives/86297/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-518.jpg)|2026-10-13
-9|NSFS-516|[部下におしおきされて ドM女社長](https://moive.pp.ua/index.php/archives/86281/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-516.jpg)|2026-10-13
+1|nagst-028|[【配信限定】玉城夏帆 ベスト 整った顔立ちと母の熟れボディがたまらない](https://moive.pp.ua/index.php/archives/87517/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/nagst00028_4-1.jpg)|2026-11-24
+2|NSFS-529|[夫を助けるために・・ 働く妻のいやらしい肉体](https://moive.pp.ua/index.php/archives/87498/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-529jpg.jpg)|2026-11-24
+3|NSFS-528|[ザ・和姦26 犯●れた男に狂う妻](https://moive.pp.ua/index.php/archives/87414/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-528.jpg)|2026-11-24
+4|NSFS-530|[貧困・孤独死・人生放棄・無職 絶望の男たちに贈る ボランティアセックス](https://moive.pp.ua/index.php/archives/87404/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-530.jpg)|2026-11-24
+5|NSFS-527|[上司の前で・・私の妻がヌードモデルになりました。 ベストVOL.5](https://moive.pp.ua/index.php/archives/87532/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-527.jpg)|2026-11-10
+6|NSFS-524|[人妻キッチンカー 本日も「肉体返済」営業中。](https://moive.pp.ua/index.php/archives/87500/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-524.jpg)|2026-11-10
+7|NSFS-525|[覗き見る。 妻と部下の不貞行為90日](https://moive.pp.ua/index.php/archives/87494/)|![image](https://www.nagae-style.com/wp/wp-content/uploads/2026/10/NSFS-525.jpg)|2026-11-10
 
-[MORE](/NAGAE-STYLE/2026-10.md)
+[MORE](/NAGAE-STYLE/2026-11.md)
 
 ## Premium-Beauty
 |NO.|品番|Title|Cover|Release|
 |:---|:---|:---|:---|:---|
-1|PRVR-093|[人気No.1セラピスト・三好佑香の種搾りメンズエステVR！ ニッコにこ乳首こねくり！オイル手コキ&追撃男潮！密着汗だく騎乗位SEX！何度でも中出しOK！ヌキなしのハズが…チ○ポバカになるまで射精できる極上（秘）サービス！](https://moive.pp.ua/index.php/archives/87079/)|![image](https://cdn.up-timely.com/image/8/content/87333/szdBT1Wja0aqGAVl6M5edMov2fa2S3YCydtcK02n.jpg)|2026-10-23
-2|PRED-897|[大人アオハル 結婚5年目の記念日に妻と制服いちゃラブ中出しSEX](https://moive.pp.ua/index.php/archives/87034/)|![image](https://cdn.up-timely.com/image/8/content/87691/zJcy3OHb717qr7LuqGitzJWqE9TJBHSKmPMtYsYr.jpg)|2026-10-20
-3|PRWF-017|[人妻自宅エステ 押しに弱い若妻に底辺デカマラを曝け出しゲス隣人オヤジ(俺)の言いなり肉便器にシテやった…！](https://moive.pp.ua/index.php/archives/87004/)|![image](https://cdn.up-timely.com/image/8/content/87688/eM5Kx1IOHTmcRAlKRxgg6sNfxucHr3FwLtAZON8A.jpg)|2026-10-20
-4|PRED-900|[身代わり孕ませ肉便器　愛する夫の闇金返済のため、絶倫極道チ○ポに12発も中出しされ続けたワタシ…。](https://moive.pp.ua/index.php/archives/86993/)|![image](https://cdn.up-timely.com/image/8/content/87689/VFmoRioBoZi18FoeGwngdqjlbxamtkrTpn993u3K.jpg)|2026-10-20
-5|PRED-903|[え？即ズボですか？「もうイッてるってばぁ！」状態でおっとりお姉さんに膣ゴリ追撃ピストン！連続中出しでドロドロ精子逆流させながらずーっと終わらない半泣きアクメ！](https://moive.pp.ua/index.php/archives/86977/)|![image](https://cdn.up-timely.com/image/8/content/87690/z7THrRrmQYUFNVQ9EBQYmx8DPfF3cJm0Wu7MJu1S.jpg)|2026-10-20
-6|PBD-528|[気高きお姉さん達をアクメ犯し漁る！絶倫すぎるクズ男達の集団FUCK！乱交ベスト](https://moive.pp.ua/index.php/archives/86969/)|![image](https://cdn.up-timely.com/image/8/content/87692/XXtgpSQRWMwrqlhbYUFajHfocyYrwNq49jfG3esV.jpg)|2026-10-20
-7|PRPM-001|[【寝取り痴女】Special 巨乳結婚プランナー楪カレン＆逢沢みゆの二人が囁き破滅中出しさせてあげる](https://moive.pp.ua/index.php/archives/86964/)|![image](https://cdn.up-timely.com/image/8/content/87686/VfwQbdTP5Wj2S9WmysJJM3buCeUMkf45C0ni8bgC.jpg)|2026-10-20
-8|PBD-527|[元地方局アナウンサー 三好佑香 初BEST 12時間](https://moive.pp.ua/index.php/archives/86956/)|![image](https://cdn.up-timely.com/image/8/content/87685/5NEUzVrLCcfzrWvD5q4HDqcwQoDC3U2UnLMJqsSd.jpg)|2026-10-20
+1|PRVR-096|[専属・小松空 初VR　細身Gカップ巨乳の若妻と2人きりで秘密の中出し温泉不倫セックス。](https://moive.pp.ua/index.php/archives/88479/)|![image](https://cdn.up-timely.com/image/8/content/87573/eyc583rVUs2WkvuSKFJsblWlerHzglkwHGDgbLw6.jpg)|2026-11-20
+2|PBD-530|[OLパンスト引き裂く凌辱性交50射精　働くお姉さんの艶尻と美脚が映えるパンストをズラして、破いて、何度も恥辱中出しBEST](https://moive.pp.ua/index.php/archives/88393/)|![image](https://cdn.up-timely.com/image/8/content/88159/tNmfDcqYDxndkR5fOoGJpTupsdUBDmr6Je9fdOgM.jpg)|2026-11-17
+3|PBD-529|[新2025年PREMIUMは最高潮を迎える24タイトル！超長尺1380分スペシャル！盛り沢山のディスク6枚組！超豪華な特大ボリュームBEST](https://moive.pp.ua/index.php/archives/88375/)|![image](https://cdn.up-timely.com/image/8/content/88167/CefPwMJqMAghoIRUK1USraRaNZbKvO4gDitcuSZl.jpg)|2026-11-17
+4|PRED-908|[出張先で大嫌いな上司と悪夢の相部屋。何度も、何度も中出しされるうちに鬼絶倫チ○ポの虜になってしまったワタシ…](https://moive.pp.ua/index.php/archives/88343/)|![image](https://cdn.up-timely.com/image/8/content/88161/Ewdb7KXKOodR5nnrqgjjh5A49HTH4OJJn9a5MKRg.jpg)|2026-11-17
+5|PRED-896|[超焦らし魔なカノジョは中々挿れさせてくれないのにどエロいベロチュウや手コキ超絶テクニックで責め続け挿入した途端…精子が枯れるまで何度も求める淫乱ビッチ化する](https://moive.pp.ua/index.php/archives/88319/)|![image](https://cdn.up-timely.com/image/8/content/88165/veWXe0b1oP9TNm70OXYTI57JIB3TSJyu3eewP818.jpg)|2026-11-17
+6|PRED-907|[囚われた女捜査官が超強力吸引性器具（吸うやつ）でクリトリス・乳首を執拗に尋問され脳バグ痙攣絶頂](https://moive.pp.ua/index.php/archives/88312/)|![image](https://cdn.up-timely.com/image/8/content/88164/VfoLVD1b5sFJ3R6iYPhnC8ppwr14fAnss2L5VrB4.jpg)|2026-11-17
+7|PRED-906|[色白美尻の家事代行お姉さんに即ハメ！僕のチ〇ポを求めて押しかけてきたので何度も種付け中出ししてやった。](https://moive.pp.ua/index.php/archives/88304/)|![image](https://cdn.up-timely.com/image/8/content/88162/Lq0vGxEEfMxDU7k5n8OeGgWAePencf9AC6nVfSIw.jpg)|2026-11-17
+8|PRED-909|[アナタも絶対前戯上達させられる！シコって学べる！How to SEX！幸村泉希をイカせよう！！！](https://moive.pp.ua/index.php/archives/88261/)|![image](https://cdn.up-timely.com/image/8/content/88163/vOoCuXGZMiBIQjZwIOPwc87Yg8W39gOBteVyHd6f.jpg)|2026-11-17
+9|PRED-904|[電車通勤中に、目の前のHカップ巨乳に理性が崩壊して魔が差したのに...こっそり痴漢中出しさせてくれる先輩OLの楪さん](https://moive.pp.ua/index.php/archives/88209/)|![image](https://cdn.up-timely.com/image/8/content/88166/w4gvKAkn4dAGBErCfjtAmEx0yqcVeAEbzoVTFjlT.jpg)|2026-11-17
 
-[MORE](/Premium-Beauty/2026-10.md)
+[MORE](/Premium-Beauty/2026-11.md)
